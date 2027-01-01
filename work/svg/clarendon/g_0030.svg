@@ -1,17 +1,1 @@
-<?xml version="1.0" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN"
- "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
-<svg version="1.0" xmlns="http://www.w3.org/2000/svg"
- width="35.000000pt" height="52.000000pt" viewBox="0 0 35.000000 52.000000"
- preserveAspectRatio="xMidYMid meet">
-<metadata>
-Created by potrace 1.16, written by Peter Selinger 2001-2019
-</metadata>
-<g transform="translate(0.000000,52.000000) scale(0.100000,-0.100000)"
-fill="#000000" stroke="none">
-<path d="M115 508 c-77 -42 -109 -117 -110 -253 0 -100 21 -159 76 -215 47
--46 138 -44 189 5 56 54 74 109 74 220 0 100 -15 155 -56 205 -38 47 -123 66
--173 38z m92 -55 c23 -56 24 -323 1 -375 -18 -40 -37 -48 -58 -23 -22 26 -35
-206 -23 304 12 97 25 131 49 131 8 0 22 -17 31 -37z"/>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="46.667" height="69.333" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="0 0 35 52"><metadata>Created by potrace 1.16, written by Peter Selinger 2001-2019</metadata><g fill="#000" stroke="none"><path d="M115 508 c-77 -42 -109 -117 -110 -253 0 -100 21 -159 76 -215 47 -46 138 -44 189 5 56 54 74 109 74 220 0 100 -15 155 -56 205 -38 47 -123 66 -173 38z m92 -55 c23 -56 24 -323 1 -375 -18 -40 -37 -48 -58 -23 -22 26 -35 206 -23 304 12 97 25 131 49 131 8 0 22 -17 31 -37z" transform="translate(0.000000,52.000000) scale(0.100000,-0.100000)"/></g></svg>
