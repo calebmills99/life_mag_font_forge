@@ -1,0 +1,228 @@
+
+import fontforge, os
+f = fontforge.font()
+f.encoding = "UnicodeFull"
+f.familyname = "LIFESlab"
+f.fontname = "LIFESlab-Bold"
+f.fullname = "LIFESlab-Bold"
+f.em = 1000
+f.ascent = 800; f.descent = 200
+
+g = f.createChar(8220, "“")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_201c.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(83, "S")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0053.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(104, "h")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0068.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(111, "o")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_006f.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(114, "r")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0072.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(116, "t")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0074.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(121, "y")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0079.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(8221, "”")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_201d.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(110, "n")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_006e.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(101, "e")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0065.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(100, "d")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0064.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(115, "s")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0073.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(97, "a")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0061.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(117, "u")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0075.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(103, "g")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0067.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(108, "l")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_006c.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(44, ",")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_002c.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(45, "-")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_002d.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(102, "f")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0066.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(105, "i")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0069.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(107, "k")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_006b.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(120, "x")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0078.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(119, "w")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_0077.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+g = f.createChar(46, ".")
+g.importOutlines("/home/nobby/life_mag_font_forge/work/svg/shorty/g_002e.svg")
+g.transform((1,0,0,-1,0,0))
+bb = g.boundingBox()
+w = int((bb[2]-bb[0]) * 10.294117647058824) + 90
+g.width = w
+g.left_side_bearing = 45
+g.vwidth = w
+
+f.generate("/home/nobby/life_mag_font_forge/work/LIFESlab-Bold.otf")
+print("wrote /home/nobby/life_mag_font_forge/work/LIFESlab-Bold.otf")

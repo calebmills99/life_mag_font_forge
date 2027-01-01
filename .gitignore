@@ -1,0 +1,23 @@
+# Page scans — 6.4k images, ~579MB (source data, kept locally)
+1967-ALL/
+
+# Headline line crops — 9.5k images, ~117MB; manifest.jsonl index kept
+work/headlines/*.png
+work/headlines/*.pbm
+
+# Contact sheets — regenerable montages
+work/sheets/
+work/sheets2/
+
+# Ad-hoc test renders
+work/test_*.png
+work/contact_all.png
+
+# FontForge source/build trees — tool checkouts, not project files
+fontforge/
+fontforge-20251009/
+
+# Python env & caches
+.venv/
+__pycache__/
+*.pyc
